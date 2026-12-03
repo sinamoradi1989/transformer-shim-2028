@@ -179,7 +179,7 @@ st.markdown(
     "<div style='text-align: center; color: gray;'>"
     "Created by Sina Moradi & Daniel Andrews"
     "<br>"
-    "https://github.com/sinamoradi1989/transformer-shims"
+    "https://github.com/sinamoradi1989/transformer-shim-2028"
     "</div>",
     unsafe_allow_html=True
 )
